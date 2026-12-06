@@ -1,0 +1,6 @@
+node_modules/
+output/
+run-output/
+*.log
+*.png
+*.jpg
